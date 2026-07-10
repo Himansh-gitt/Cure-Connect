@@ -29,12 +29,12 @@ const appointmentSchema = new mongoose.Schema({
   paymentStatus: {
     type: String,
     enum: ['Pending', 'Paid', 'Refunded'],
-    default: 'Pending'
+    default: 'Paid'
   },
   payoutStatus: {
     type: String,
     enum: ['Pending', 'Paid', 'Cancelled'],
-    default: 'Pending'
+    default: 'Paid'
   },
   payoutDate: { type: Date }, // When the doctor was paid
   paymentMethod: { type: String, default: 'Online' },

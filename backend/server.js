@@ -36,7 +36,7 @@ app.use(response);
 
 // Initialize passport
 app.use(passportLib.initialize());
-
+console.log("MONGODB_URI =", process.env.MONGODB_URI);
 // Mongo
 mongoose.connect(process.env.MONGODB_URI)
   .then(() => console.log('MongoDB connected'))
